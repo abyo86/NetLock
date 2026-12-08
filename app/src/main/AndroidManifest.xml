@@ -4,6 +4,7 @@
     <application
         android:allowBackup="false"
         android:label="NetLock"
+        android:icon="@drawable/netlock_icon"
         android:theme="@android:style/Theme.Material.Light.NoActionBar">
         <activity android:name=".MainActivity" android:exported="true">
             <intent-filter>
