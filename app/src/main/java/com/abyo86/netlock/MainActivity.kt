@@ -1,6 +1,7 @@
 package com.abyo86.netlock
 
 import android.app.Activity
+import android.app.AlertDialog
 import android.content.Intent
 import android.graphics.Typeface
 import android.graphics.drawable.GradientDrawable
@@ -28,6 +29,16 @@ class MainActivity : Activity() {
                 .getStringSet(KEY_BLOCKED, emptySet()).orEmpty()
         )
         render()
+        showWelcomeMessage()
+    }
+
+    private fun showWelcomeMessage() {
+        AlertDialog.Builder(this)
+            .setTitle("أهلاً وسهلاً")
+            .setMessage("أهلاً وسهلاً بكم في تطبيق عبود عظله ❤️")
+            .setPositiveButton("يلا نبدأ", null)
+            .setCancelable(true)
+            .show()
     }
 
     private fun render() {
